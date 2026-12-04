@@ -1,0 +1,66 @@
+{
+ "id": "w194",
+ "repo": "sekkanjo",
+ "repository": "https://github.com/boku-kai/sekkanjo",
+ "title": "雪寒帖",
+ "writer": "鍾繇",
+ "script": "行書",
+ "era": "魏",
+ "country": "中国",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [
+  {
+   "file": "images/01.jpg",
+   "thumb": "thumbs/01.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%E5%AE%8B%E6%90%A8%E5%A4%A7%E8%A7%80%E5%B8%96%EF%BC%88%E4%BA%8C%EF%BC%89_%E5%86%8A_%E9%AD%8F%E9%8D%BE%E7%B9%87%E9%9B%AA%E5%AF%92%E5%B8%96.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/3/31/%E5%AE%8B%E6%90%A8%E5%A4%A7%E8%A7%80%E5%B8%96%EF%BC%88%E4%BA%8C%EF%BC%89_%E5%86%8A_%E9%AD%8F%E9%8D%BE%E7%B9%87%E9%9B%AA%E5%AF%92%E5%B8%96.jpg",
+   "width": 2343,
+   "height": 1935,
+   "license": "Public domain",
+   "artist": "鍾繇",
+   "credit": "https://digitalarchive.npm.gov.tw/Painting/Content?pid=23268&amp;Dept=P",
+   "description": "​十二日。繇白。雪寒。想勝常。得張侯書。賢從帷帳之悼。甚哀傷。不可言。疾患自宜量力。不復具（具字一釋「一一」）。繇白。",
+   "date": "宋朝大觀年間"
+  }
+ ],
+ "books": [
+  {
+   "dir": "books/cm-w194",
+   "title": "雪寒帖 (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:%E5%AE%8B%E6%90%A8%E5%A4%A7%E8%A7%80%E5%B8%96%EF%BC%88%E4%BA%8C%EF%BC%89_%E5%86%8A_%E9%AD%8F%E9%8D%BE%E7%B9%87%E9%9B%AA%E5%AF%92%E5%B8%96.jpg",
+   "credit": "Wikimedia Commons 「宋搨大觀帖（二） 冊 魏鍾繇雪寒帖.jpg」 鍾繇 / Public domain",
+   "frames": [
+    {
+     "file": "books/cm-w194/images/001.jpg",
+     "thumb": "books/cm-w194/thumbs/001.jpg",
+     "page": "001.jpg",
+     "width": 2343,
+     "height": 1935,
+     "rect": [
+      1222,
+      210,
+      925,
+      1565
+     ]
+    },
+    {
+     "file": "books/cm-w194/images/001.jpg",
+     "thumb": "books/cm-w194/thumbs/001.jpg",
+     "page": "001.jpg",
+     "width": 2343,
+     "height": 1935,
+     "rect": [
+      198,
+      213,
+      918,
+      1565
+     ]
+    }
+   ]
+  }
+ ]
+}
